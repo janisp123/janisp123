@@ -1,6 +1,6 @@
 # Janis Paegle
 
-I’m a mechanic in food production in Riga. In my spare time I build tools for problems I’ve run into myself. I use ChatGPT and Codex for code, tests and documentation. My part is deciding what the tool needs to do, trying it as a user and catching the places where it falls short.
+I work as an operator at a food production company in Riga. In my spare time I build tools for problems I’ve run into myself. I use ChatGPT and Codex for code, tests and documentation. My part is deciding what the tool needs to do, trying it as a user and catching the places where it falls short.
 
 ## Selected projects
 
