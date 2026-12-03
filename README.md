@@ -14,7 +14,7 @@ I work as an operator at a food production company in Riga. In my spare time I b
 
 ## Recent milestones
 
-- Published my portfolio on a Linux VPS with HTTPS and a three-language project directory.
+- Published my portfolio on a Linux VPS with HTTPS in English, Latvian and Russian.
 - Shipped Chess Predict as an independent browser app on its own subdomain.
 - Verified a tested, separately approved GitHub-to-VPS release for the homepage. Chess deploy automation is still in progress.
 
