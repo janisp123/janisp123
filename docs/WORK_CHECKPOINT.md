@@ -2,7 +2,7 @@
 
 ## Current state
 
-**PROFILE-HOBBY-001 · STARTED 2026-12-20.** Codex is preparing the Owner-approved README update on `docs/hobby-projects` from `f652727f001229ca64342781d7b0f031c564b54f`. Lead with five playable games and tools, keep source links and remove personal background. Next, check links and public copy before independent review. No account or repository settings change.
+**PROFILE-HOBBY-001 · STARTED 2026-12-20.** Codex is preparing the Owner-approved README update on `docs/hobby-projects` from `f652727f001229ca64342781d7b0f031c564b54f`. Lead with five playable games and tools, keep source links and remove personal background. The README is prepared for independent review. PASS on 2026-12-20 for five public destinations, source repository visibility, the mechanics handbook, Markdown link structure and public copy. No software tests apply. Next, independently review the draft head before any Owner-approved merge. No account or repository settings change.
 
 ## Earlier baseline
 
